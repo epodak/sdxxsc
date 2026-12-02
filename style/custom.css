@@ -1,0 +1,10 @@
+.small-btn {
+    min-width: 60px !important;
+    max-width: 80px !important;
+    padding: 2px 8px !important;
+    height: 32px !important;
+    font-size: 12px !important;
+    margin-left: 8px !important;
+    background-color: lime !important; /* 测试样式 */
+    border: 2px solid red !important;   /* 测试样式 */
+} 

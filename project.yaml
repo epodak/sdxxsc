@@ -1,0 +1,45 @@
+# ==============================================================================
+# Project Metadata & Semantic Identity (project.yaml)
+# 自动由 gproject 本地扫描建档生成；请按需补充 why 与 relations。
+# ==============================================================================
+
+schema_version: 1
+id: "sdxxsc"
+name: "选品工具 MVP"
+summary: "这是一个基于Python和Gradio构建的产品信息管理工具的最小可行产品(MVP)。该工具旨在帮助用户方便地管理产品信息、生成产品描述以及优化多渠道内容。"
+why: ""
+
+status: dormant
+type: python
+maturity: experimental
+
+scope:
+  type: repository
+  ref: null
+
+repo:
+  provider: github
+  owner: epodak
+  name: "sdxxsc"
+  default_branch: "main"
+
+workspace:
+  preferred_name: "sdxxsc"
+  locations:
+    windows:
+      - "D:/_AI/10_DOING/eShop/sdxxsc"
+
+relations:
+  belongs_to: []
+  related: []
+
+capabilities:
+  stack:
+    - python
+  tags:
+    - "doing"
+
+agent:
+  docs_portal: "README.md"
+  sync_to_catalog: true
+  generated_by: "gproject-local-bootstrap"
